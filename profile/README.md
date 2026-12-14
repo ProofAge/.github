@@ -2,7 +2,7 @@
 
 Identity and age verification for websites and apps. Your user takes a photo of their ID document and a live selfie. ProofAge reads the document, checks that the selfie is live and that both faces match, and sends you the decision by webhook. Passports, ID cards, driver's licenses and residence permits from 190+ countries are accepted. Where a selfie is enough, ProofAge can estimate age from the face alone.
 
-You pay per verification, billed monthly, with no subscription and no monthly minimum. A new account gets 500 free live verifications that never expire, and test workspaces are always free.
+**Pay as you go, billed monthly:** you pay only for the verifications you use, with no subscription and no monthly minimum. A new account gets 500 free live verifications that never expire, and test workspaces are always free.
 
 [Website](https://proofage.net) · [Docs](https://docs.proofage.net) · [Pricing](https://proofage.net/pricing) · [Sign up](https://app.proofage.net/register) · [Live demo](https://demo.proofage.net)
 
