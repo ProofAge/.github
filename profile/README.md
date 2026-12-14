@@ -18,7 +18,7 @@ There are no paid add-ons. Every account gets:
 
 ## Privacy and GDPR
 
-- Data is hosted in the EU by default, and the AI models that analyze images and documents run there too. They never fall back to models hosted in the US. Verification photos, documents and face data are never used to train models.
+- Data is stored and processed in the EU by default. Verification photos, documents and face data are never used to train models.
 - For each workspace, you choose how much data is kept. In Private mode, photos and document data are deleted right after the decision. In Protected mode, they are kept for the retention period you set.
 - A [Data Processing Agreement](https://proofage.net/dpa) under GDPR Article 28, with standard contractual clauses, is available. Details are on the [security page](https://proofage.net/security).
 
