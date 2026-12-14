@@ -25,9 +25,11 @@ Each SDK signs requests, verifies webhook signatures and retries safely. All of 
 - **PrestaShop:** [prestashop-plugin](https://github.com/ProofAge/prestashop-plugin)
 - **Shopify:** [setup guide](https://docs.proofage.net/integration/plugins/shopify)
 
-## For AI assistants
+## For AI assistants and app builders
 
 The hosted [ProofAge MCP server](https://proofage.net/mcp-server) lets Claude, ChatGPT, Cursor and other MCP clients integrate ProofAge into your app, look up verifications and handle support requests. You sign in with your ProofAge account; there are no keys to paste. The plugin for Claude Code and Cursor is in [mcp](https://github.com/ProofAge/mcp).
+
+ProofAge also works in apps built with [Lovable, Bolt, v0, Replit, base44 and other AI app builders](https://proofage.net/developers#app-builders). Ask the builder's agent to add identity or age verification: it writes the backend function that starts a verification, the button that opens it and the webhook handler that records the result. In Lovable, Bolt, v0 and Replit the agent connects to the MCP server; in other builders you paste the prompt from the [AI app builders guide](https://docs.proofage.net/integration/ai-app-builders).
 
 ## Contact
 
