@@ -1,10 +1,26 @@
 # ProofAge
 
-Identity and age verification for websites and apps. The person photographs an ID document and takes a live selfie. ProofAge reads the document, checks that the selfie is live and that the two faces match, and sends you the decision by webhook. Passports, ID cards, driver's licenses and residence permits from 190+ countries are accepted. Where a selfie is enough, ProofAge can estimate age from the face alone.
+Identity and age verification for websites and apps. Your user takes a photo of their ID document and a live selfie. ProofAge reads the document, checks that the selfie is live and that both faces match, and sends you the decision by webhook. Passports, ID cards, driver's licenses and residence permits from 190+ countries are accepted. Where a selfie is enough, ProofAge can estimate age from the face alone.
 
 You pay per verification, billed monthly, with no subscription and no monthly minimum. A new account gets 500 free live verifications that never expire, and test workspaces are always free.
 
 [Website](https://proofage.net) · [Docs](https://docs.proofage.net) · [Pricing](https://proofage.net/pricing) · [Sign up](https://app.proofage.net/register) · [Live demo](https://demo.proofage.net)
+
+## Included in every account
+
+There are no paid add-ons. Every account gets:
+
+- **White label:** the flow shows your logo and colors, on your own domain or embedded in your page.
+- **Team security:** single sign-on with Google, Microsoft or your own SAML provider, two-factor authentication that administrators can require, team roles and multiple workspaces.
+- **Audit log:** who opened verification data, what was changed and who signed in.
+- **Repeat accounts blocked:** a face blocklist, a device blocklist and duplicate detection keep banned users from coming back with a new email or document.
+- **Free face re-verification:** a selfie check that the same person is back, before a payout or after account recovery.
+
+## Privacy and GDPR
+
+- Hosting and AI analysis run in the EU by default, with no fallback to AI models in the US. Verification photos, documents and face data are never used to train models.
+- You choose per workspace how much is kept. In Private mode, photos and document data are deleted right after the decision. In Protected mode, they are kept for the retention period you set.
+- A [Data Processing Agreement](https://proofage.net/dpa) under GDPR Article 28, with standard contractual clauses. Details on the [security page](https://proofage.net/security).
 
 ## Server SDKs
 
